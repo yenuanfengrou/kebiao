@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "version": "c49e40c32d",
+ "version": "2858e5f5f0",
  "semesterStart": "2026-09-07",
  "totalWeeks": 19,
  "periodTimes": {
@@ -2448,9 +2448,10 @@ window.SCHEDULE = {
    "course": "PBL考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
-   "group": null
+   "group": null,
+   "timeLabel": "8:30–10:30"
   },
   {
    "date": "2026-12-10",
@@ -2506,7 +2507,7 @@ window.SCHEDULE = {
    "course": "口腔颌面医学影像诊断学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
    "timeLabel": "8:30–10:30"
@@ -2520,7 +2521,7 @@ window.SCHEDULE = {
    "course": "数字化口腔医学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
    "timeLabel": "8:30–10:30"
@@ -2534,7 +2535,7 @@ window.SCHEDULE = {
    "course": "口腔修复学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
    "timeLabel": "8:30–10:30"
@@ -2548,7 +2549,7 @@ window.SCHEDULE = {
    "course": "口腔组织病理学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
    "timeLabel": "8:30–10:30"
@@ -2562,7 +2563,7 @@ window.SCHEDULE = {
    "course": "口腔种植学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
    "timeLabel": "8:30–10:30"
@@ -2585,15 +2586,15 @@ window.SCHEDULE = {
    "date": "2027-01-05",
    "week": 18,
    "weekday": 2,
-   "startPeriod": 1,
-   "endPeriod": 3,
+   "startPeriod": 6,
+   "endPeriod": 8,
    "course": "口腔颌面外科学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
-   "timeLabel": "8:30–10:30"
+   "timeLabel": "14:30–16:30"
   },
   {
    "date": "2027-01-08",
@@ -2604,7 +2605,7 @@ window.SCHEDULE = {
    "course": "牙体牙髓病学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
    "timeLabel": "8:30–10:30"
@@ -2618,7 +2619,7 @@ window.SCHEDULE = {
    "course": "儿童口腔医学考试",
    "topic": "",
    "teacher": "",
-   "room": "",
+   "room": "101、106 教室",
    "kind": "exam",
    "group": null,
    "timeLabel": "8:30–10:30"
