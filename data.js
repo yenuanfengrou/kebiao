@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "version": "2858e5f5f0",
+ "version": "9f2898ed4b",
  "semesterStart": "2026-09-07",
  "totalWeeks": 19,
  "periodTimes": {
@@ -2448,10 +2448,10 @@ window.SCHEDULE = {
    "course": "PBL考试",
    "topic": "",
    "teacher": "",
-   "room": "101、106 教室",
+   "room": "",
    "kind": "exam",
    "group": null,
-   "timeLabel": "8:30–10:30"
+   "timeLabel": "8:30–10:15"
   },
   {
    "date": "2026-12-10",

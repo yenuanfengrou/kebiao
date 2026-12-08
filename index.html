@@ -508,7 +508,7 @@ function showDetail(e){
     ${topic?`<div class="kv"><span>讲课内容</span><span style="max-height:40vh;overflow:auto">${topic}</span></div>`:''}
     ${teacherText?`<div class="kv"><span>老师</span><span>${teacherText}</span></div>`:''}
     <div class="kv"><span>地点</span><span>${e.room||'—'}</span></div>
-    ${e.kind==='exam'?`<div class="kv"><span>考场</span><span style="text-align:right;line-height:1.7">1–86 号 → 101 教室<br>87 号及以后 → 106 教室<br><span style="color:var(--sub)">提前 10–15 分钟到 101 门口抽号</span></span></div>`:''}
+    ${(e.kind==='exam' && e.room)?`<div class="kv"><span>考场</span><span style="text-align:right;line-height:1.7">1–86 号 → 101 教室<br>87 号及以后 → 106 教室<br><span style="color:var(--sub)">提前 10–15 分钟到 101 门口抽号</span></span></div>`:''}
     <div class="kv"><span>类型</span><span>${kindName}${e.group?' · '+e.group+'组':''}</span></div>`;
   document.getElementById('detail').classList.add('show');
 }
