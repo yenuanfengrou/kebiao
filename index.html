@@ -442,6 +442,7 @@ function renderWeek(){
     </div>`;
   });
   document.getElementById('grid').innerHTML = html;
+  document.getElementById('grid').style.gridTemplateRows = '46px repeat(8,44px) repeat(5,34px)';
   document.getElementById('wkHint').textContent =
     `当前：${S.ab}组 · ${S.n}组 · PBL 周${S.pbl==='mon'?'一':'二'}`;
 }
@@ -496,11 +497,16 @@ function showDetail(e){
   const t1 = e.timeLabel ? e.timeLabel.split('–')[0] : D.periodTimes[e.startPeriod][0];
   const t2 = e.timeLabel ? e.timeLabel.split('–')[1] : D.periodTimes[e.endPeriod][1];
   const kindName = {theory:'理论课', lab:'实验课', pbl:'PBL', exam:'考试', activity:'学术活动', holiday:'假期'}[e.kind]||'';
+  let topic = e.topic || '';
+  if(!topic && e.items && e.items.length){
+    topic = '共 ' + e.items.length + ' 项：' + e.items.join('；');
+  }
+  const teacherText = (e.teachers && e.teachers.length > 1) ? e.teachers.join('、') : (e.teacher || '');
   document.getElementById('dBody').innerHTML = `
     <div class="kv"><span>时间</span><span>${fmtDate(e.date)} ${DAY_NAMES[e.weekday-1]} ${t1}–${t2}</span></div>
     <div class="kv"><span>节次</span><span>第 ${e.startPeriod}–${e.endPeriod} 节</span></div>
-    ${e.topic?`<div class="kv"><span>讲课内容</span><span>${e.topic}</span></div>`:''}
-    ${e.teacher?`<div class="kv"><span>老师</span><span>${e.teacher}</span></div>`:''}
+    ${topic?`<div class="kv"><span>讲课内容</span><span style="max-height:40vh;overflow:auto">${topic}</span></div>`:''}
+    ${teacherText?`<div class="kv"><span>老师</span><span>${teacherText}</span></div>`:''}
     <div class="kv"><span>地点</span><span>${e.room||'—'}</span></div>
     <div class="kv"><span>类型</span><span>${kindName}${e.group?' · '+e.group+'组':''}</span></div>`;
   document.getElementById('detail').classList.add('show');
