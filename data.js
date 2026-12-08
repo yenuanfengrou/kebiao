@@ -1,5 +1,5 @@
 window.SCHEDULE = {
- "version": "e9739a4e86",
+ "version": "c49e40c32d",
  "semesterStart": "2026-09-07",
  "totalWeeks": 19,
  "periodTimes": {
@@ -77,11 +77,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体1",
-   "topic": "",
-   "teacher": "",
+   "topic": "牙体牙髓常用器械介绍及口腔病历书写",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-08",
@@ -116,11 +119,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体1",
-   "topic": "",
-   "teacher": "",
+   "topic": "牙体牙髓常用器械介绍及口腔病历书写",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-09",
@@ -142,11 +148,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复1",
-   "topic": "",
-   "teacher": "",
+   "topic": "常规藻酸盐印模技术，灌模型",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-09-10",
@@ -168,11 +178,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复1",
-   "topic": "",
-   "teacher": "",
+   "topic": "常规藻酸盐印模技术，灌模型",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-09-14",
@@ -207,11 +221,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体2",
-   "topic": "",
-   "teacher": "",
+   "topic": "橡皮障隔离术",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-15",
@@ -246,11 +263,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体2",
-   "topic": "",
-   "teacher": "",
+   "topic": "橡皮障隔离术",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-16",
@@ -272,11 +292,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复2",
-   "topic": "",
-   "teacher": "",
+   "topic": "下磨牙铸造全冠的牙体制备（塑模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-09-17",
@@ -298,11 +322,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复2",
-   "topic": "",
-   "teacher": "",
+   "topic": "下磨牙铸造全冠的牙体制备（塑模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-09-18",
@@ -350,11 +378,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体3",
-   "topic": "",
-   "teacher": "",
+   "topic": "口腔医师术式、支点及钻针切割练习（塑料牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-22",
@@ -389,11 +420,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体3",
-   "topic": "",
-   "teacher": "",
+   "topic": "口腔医师术式、支点及钻针切割练习（塑料牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-23",
@@ -415,11 +449,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复3",
-   "topic": "",
-   "teacher": "",
+   "topic": "下磨牙铸造全冠的牙体制备（头模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-09-24",
@@ -441,11 +479,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复3",
-   "topic": "",
-   "teacher": "",
+   "topic": "下磨牙铸造全冠的牙体制备（头模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-09-25",
@@ -494,11 +536,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体4",
-   "topic": "",
-   "teacher": "",
+   "topic": "窝洞预备（头模 ）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-28",
@@ -507,11 +552,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化1",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "口腔扫描的应用",
+   "teacher": "陈靓雯",
+   "room": "201/203",
    "kind": "lab",
-   "group": "③"
+   "group": "③",
+   "teachers": [
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-09-29",
@@ -546,11 +594,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体4",
-   "topic": "",
-   "teacher": "",
+   "topic": "窝洞预备（头模 ）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-09-29",
@@ -559,11 +610,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化1",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "口腔扫描的应用",
+   "teacher": "陈靓雯",
+   "room": "201/203",
    "kind": "lab",
-   "group": "①"
+   "group": "①",
+   "teachers": [
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-09-30",
@@ -598,11 +652,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复4",
-   "topic": "",
-   "teacher": "",
+   "topic": "上前牙烤瓷全冠的牙体制备（头模）【演示贴面预备】",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-01",
@@ -651,11 +709,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复4",
-   "topic": "",
-   "teacher": "",
+   "topic": "上前牙烤瓷全冠的牙体制备（头模）【演示贴面预备】",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-09",
@@ -677,11 +739,14 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "数字化实验1",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "口腔扫描的应用",
+   "teacher": "陈靓雯",
+   "room": "201/203",
    "kind": "lab",
-   "group": "②"
+   "group": "②",
+   "teachers": [
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-10-09",
@@ -690,11 +755,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "影像1",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "颌骨炎症及外伤影像阅片",
+   "teacher": "李航",
+   "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "李航"
+   ]
   },
   {
    "date": "2026-10-12",
@@ -729,11 +797,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体5",
-   "topic": "",
-   "teacher": "",
+   "topic": "粘接修复术（后牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-10-12",
@@ -742,11 +813,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化2",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "常见修复体的设计",
+   "teacher": "马丽娅",
+   "room": "201/203",
    "kind": "lab",
-   "group": "③"
+   "group": "③",
+   "teachers": [
+    "马丽娅"
+   ]
   },
   {
    "date": "2026-10-13",
@@ -781,11 +855,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体5",
-   "topic": "",
-   "teacher": "",
+   "topic": "粘接修复术（后牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-10-13",
@@ -794,11 +871,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化2",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "常见修复体的设计",
+   "teacher": "马丽娅",
+   "room": "201/203",
    "kind": "lab",
-   "group": "①"
+   "group": "①",
+   "teachers": [
+    "马丽娅"
+   ]
   },
   {
    "date": "2026-10-14",
@@ -833,11 +913,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复5",
-   "topic": "",
-   "teacher": "",
+   "topic": "上前牙硅橡胶印模制取，灌模型（头模）【演示排龈线】",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-15",
@@ -859,11 +943,14 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "数字化实验2",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "常见修复体的设计",
+   "teacher": "马丽娅",
+   "room": "201/203",
    "kind": "lab",
-   "group": "②"
+   "group": "②",
+   "teachers": [
+    "马丽娅"
+   ]
   },
   {
    "date": "2026-10-15",
@@ -872,11 +959,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复5",
-   "topic": "",
-   "teacher": "",
+   "topic": "上前牙硅橡胶印模制取，灌模型（头模）【演示排龈线】",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-16",
@@ -937,11 +1028,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体6",
-   "topic": "",
-   "teacher": "",
+   "topic": "粘结修复术（前牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-10-19",
@@ -950,11 +1044,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化3",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "导板的设计及应用",
+   "teacher": "马丽娅",
+   "room": "201/203",
    "kind": "lab",
-   "group": "③"
+   "group": "③",
+   "teachers": [
+    "马丽娅"
+   ]
   },
   {
    "date": "2026-10-20",
@@ -989,11 +1086,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体6",
-   "topic": "",
-   "teacher": "",
+   "topic": "粘结修复术（前牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-10-20",
@@ -1002,11 +1102,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化3",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "导板的设计及应用",
+   "teacher": "马丽娅",
+   "room": "201/203",
    "kind": "lab",
-   "group": "①"
+   "group": "①",
+   "teachers": [
+    "马丽娅"
+   ]
   },
   {
    "date": "2026-10-21",
@@ -1041,11 +1144,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科1",
-   "topic": "",
-   "teacher": "",
+   "topic": "TMN 分期及活组织检查及肿瘤实习教学查房",
+   "teacher": "邓伟伟",
    "room": "101",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "邓伟伟"
+   ]
   },
   {
    "date": "2026-10-21",
@@ -1054,11 +1160,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复6",
-   "topic": "",
-   "teacher": "",
+   "topic": "前牙烤瓷固定桥的牙体制备（头模）【演示数字化印模】",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-22",
@@ -1080,11 +1190,14 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "数字化实验3",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "导板的设计及应用",
+   "teacher": "马丽娅",
+   "room": "201/203",
    "kind": "lab",
-   "group": "②"
+   "group": "②",
+   "teachers": [
+    "马丽娅"
+   ]
   },
   {
    "date": "2026-10-22",
@@ -1093,11 +1206,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科1",
-   "topic": "",
-   "teacher": "",
+   "topic": "TMN 分期及活组织检查及肿瘤实习教学查房",
+   "teacher": "邓伟伟",
    "room": "101",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "邓伟伟"
+   ]
   },
   {
    "date": "2026-10-22",
@@ -1106,11 +1222,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复6",
-   "topic": "",
-   "teacher": "",
+   "topic": "前牙烤瓷固定桥的牙体制备（头模）【演示数字化印模】",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-23",
@@ -1132,11 +1252,14 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "影像实验2",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "颌骨囊肿及肿瘤影像阅片",
+   "teacher": "王芳",
+   "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "王芳"
+   ]
   },
   {
    "date": "2026-10-23",
@@ -1145,11 +1268,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "组病1",
-   "topic": "",
-   "teacher": "",
+   "topic": "龋病、牙髓病、根尖周病、牙周病病理",
+   "teacher": "杨邵东",
    "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "杨邵东"
+   ]
   },
   {
    "date": "2026-10-26",
@@ -1184,11 +1310,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体7",
-   "topic": "",
-   "teacher": "",
+   "topic": "髓腔的解剖形态、开髓术",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-10-26",
@@ -1197,11 +1326,22 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "种植1",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "单颗牙种植外科植入（含虚拟仿真种植，头模实操种植，牙机器人种植）【理论+实践】",
+   "teacher": "王宇蓝等",
+   "room": "201/205/208",
    "kind": "lab",
-   "group": "③"
+   "group": "③",
+   "teachers": [
+    "王宇蓝",
+    "张玉峰",
+    "范启航",
+    "魏焱",
+    "赵钦",
+    "晏奇",
+    "赵梓帆",
+    "陈斯",
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-10-27",
@@ -1236,11 +1376,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体7",
-   "topic": "",
-   "teacher": "",
+   "topic": "髓腔的解剖形态、开髓术",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-10-27",
@@ -1249,11 +1392,22 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "种植1",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "单颗牙种植外科植入（含虚拟仿真种植，头模实操种植，牙机器人种植）【理论+实践】",
+   "teacher": "王宇蓝等",
+   "room": "201/205/208",
    "kind": "lab",
-   "group": "①"
+   "group": "①",
+   "teachers": [
+    "王宇蓝",
+    "张玉峰",
+    "范启航",
+    "魏焱",
+    "赵钦",
+    "晏奇",
+    "赵梓帆",
+    "陈斯",
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-10-28",
@@ -1288,11 +1442,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复7",
-   "topic": "",
-   "teacher": "",
+   "topic": "桩核蜡型的直接法制作（头模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-29",
@@ -1327,11 +1485,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复7",
-   "topic": "",
-   "teacher": "",
+   "topic": "桩核蜡型的直接法制作（头模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-10-30",
@@ -1353,11 +1515,22 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "种植实验1",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "单颗牙种植外科植入（含虚拟仿真种植，头模实操种植，牙机器人种植）【理论+实践】",
+   "teacher": "王宇蓝等",
+   "room": "201/205/208",
    "kind": "lab",
-   "group": "②"
+   "group": "②",
+   "teachers": [
+    "王宇蓝",
+    "张玉峰",
+    "范启航",
+    "魏焱",
+    "赵钦",
+    "晏奇",
+    "赵梓帆",
+    "陈斯",
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-10-30",
@@ -1366,11 +1539,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "组病2",
-   "topic": "",
-   "teacher": "",
+   "topic": "口腔颌面部囊肿、牙源性肿瘤和瘤样病变",
+   "teacher": "孙雅楠",
    "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "孙雅楠"
+   ]
   },
   {
    "date": "2026-11-02",
@@ -1405,11 +1581,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体8",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管预备 1（离体牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-02",
@@ -1418,11 +1597,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化4",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "动态导航的应用",
+   "teacher": "陈靓雯",
+   "room": "201/203",
    "kind": "lab",
-   "group": "③"
+   "group": "③",
+   "teachers": [
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-11-03",
@@ -1457,11 +1639,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体8",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管预备 1（离体牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-03",
@@ -1470,11 +1655,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "数字化4",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "动态导航的应用",
+   "teacher": "陈靓雯",
+   "room": "201/203",
    "kind": "lab",
-   "group": "①"
+   "group": "①",
+   "teachers": [
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-11-04",
@@ -1496,11 +1684,14 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "影像实验3",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "涎腺疾病影像阅片",
+   "teacher": "王芳",
+   "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "王芳"
+   ]
   },
   {
    "date": "2026-11-04",
@@ -1509,11 +1700,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复8",
-   "topic": "",
-   "teacher": "",
+   "topic": "后牙邻颌嵌体的牙体制备（头模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-11-05",
@@ -1535,11 +1730,19 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "种植实验2",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "种植印模制取【理论+实践】",
+   "teacher": "孙荃等",
+   "room": "201/205/208",
    "kind": "lab",
-   "group": "②"
+   "group": "②",
+   "teachers": [
+    "孙荃",
+    "陈靓雯",
+    "吴涛",
+    "孙慧芳",
+    "张晓欣",
+    "程宁"
+   ]
   },
   {
    "date": "2026-11-05",
@@ -1548,11 +1751,15 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "修复8",
-   "topic": "",
-   "teacher": "",
+   "topic": "后牙邻颌嵌体的牙体制备（头模）",
+   "teacher": "姚陈敏等",
    "room": "201/205/208",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "姚陈敏",
+    "宋芳芳"
+   ]
   },
   {
    "date": "2026-11-06",
@@ -1574,11 +1781,14 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "数字化实验4",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "动态导航的应用",
+   "teacher": "陈靓雯",
+   "room": "201/203",
    "kind": "lab",
-   "group": "②"
+   "group": "②",
+   "teachers": [
+    "陈靓雯"
+   ]
   },
   {
    "date": "2026-11-06",
@@ -1587,11 +1797,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "组病3",
-   "topic": "",
-   "teacher": "",
+   "topic": "颌骨疾病、唾液腺疾病",
+   "teacher": "王丽",
    "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "王丽"
+   ]
   },
   {
    "date": "2026-11-09",
@@ -1626,11 +1839,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体9",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管预备 3（头模）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-09",
@@ -1639,11 +1855,19 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "种植2",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "种植印模制取【理论+实践】",
+   "teacher": "孙荃等",
+   "room": "201/205/208",
    "kind": "lab",
-   "group": "③"
+   "group": "③",
+   "teachers": [
+    "孙荃",
+    "陈靓雯",
+    "吴涛",
+    "孙慧芳",
+    "张晓欣",
+    "程宁"
+   ]
   },
   {
    "date": "2026-11-10",
@@ -1678,11 +1902,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体9",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管预备 3（头模）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-10",
@@ -1691,11 +1918,19 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "种植2",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "种植印模制取【理论+实践】",
+   "teacher": "孙荃等",
+   "room": "201/205/208",
    "kind": "lab",
-   "group": "①"
+   "group": "①",
+   "teachers": [
+    "孙荃",
+    "陈靓雯",
+    "吴涛",
+    "孙慧芳",
+    "张晓欣",
+    "程宁"
+   ]
   },
   {
    "date": "2026-11-11",
@@ -1756,11 +1991,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体10",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管充填 1（离体牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-17",
@@ -1782,11 +2020,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体10",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管充填 1（离体牙）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-18",
@@ -1808,11 +2049,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科2",
-   "topic": "",
-   "teacher": "",
+   "topic": "唇腭裂定点连线和视频播放",
+   "teacher": "李健",
    "room": "101",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "李健"
+   ]
   },
   {
    "date": "2026-11-18",
@@ -1821,11 +2065,16 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙1",
-   "topic": "",
-   "teacher": "",
+   "topic": "乳磨牙牙髓切断术及预成冠修复术（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "陈磊"
+   ]
   },
   {
    "date": "2026-11-19",
@@ -1847,11 +2096,14 @@ window.SCHEDULE = {
    "startPeriod": 3,
    "endPeriod": 5,
    "course": "影像实验4",
-   "topic": "",
-   "teacher": "",
-   "room": "见群内安排",
+   "topic": "颞下颌关节疾病影像阅片",
+   "teacher": "李威",
+   "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "李威"
+   ]
   },
   {
    "date": "2026-11-19",
@@ -1860,11 +2112,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科2",
-   "topic": "",
-   "teacher": "",
+   "topic": "唇腭裂定点连线和视频播放",
+   "teacher": "李健",
    "room": "101",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "李健"
+   ]
   },
   {
    "date": "2026-11-19",
@@ -1873,11 +2128,16 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙1",
-   "topic": "",
-   "teacher": "",
+   "topic": "乳磨牙牙髓切断术及预成冠修复术（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "陈磊"
+   ]
   },
   {
    "date": "2026-11-20",
@@ -1899,11 +2159,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "组病4",
-   "topic": "",
-   "teacher": "",
+   "topic": "口腔软组织肿瘤和瘤样病变、小组讨论",
+   "teacher": "杨嘉昕",
    "room": "101",
    "kind": "lab",
-   "group": "合班"
+   "group": "合班",
+   "teachers": [
+    "杨嘉昕"
+   ]
   },
   {
    "date": "2026-11-23",
@@ -1912,11 +2175,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体11",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管充填 2（头模）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-24",
@@ -1925,11 +2191,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体11",
-   "topic": "",
-   "teacher": "",
+   "topic": "根管充填 2（头模）",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-11-25",
@@ -1964,11 +2233,16 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙2",
-   "topic": "",
-   "teacher": "",
+   "topic": "前牙透明成型冠树脂修复技术（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "胡璇"
+   ]
   },
   {
    "date": "2026-11-26",
@@ -1990,11 +2264,16 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙2",
-   "topic": "",
-   "teacher": "",
+   "topic": "前牙透明成型冠树脂修复技术（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "胡璇"
+   ]
   },
   {
    "date": "2026-11-30",
@@ -2016,11 +2295,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体12",
-   "topic": "",
-   "teacher": "",
+   "topic": "显微根管治疗",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-12-01",
@@ -2029,11 +2311,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "牙体12",
-   "topic": "",
-   "teacher": "",
+   "topic": "显微根管治疗",
+   "teacher": "杨瑞欢",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨瑞欢"
+   ]
   },
   {
    "date": "2026-12-02",
@@ -2042,11 +2327,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科3",
-   "topic": "",
-   "teacher": "",
+   "topic": "唇腭裂录像及唇腭裂实习教学查房",
+   "teacher": "钦传奇",
    "room": "101",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "钦传奇"
+   ]
   },
   {
    "date": "2026-12-02",
@@ -2055,11 +2343,16 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙3",
-   "topic": "",
-   "teacher": "",
+   "topic": "松牙固定术（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "陈磊"
+   ]
   },
   {
    "date": "2026-12-03",
@@ -2081,11 +2374,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科3",
-   "topic": "",
-   "teacher": "",
+   "topic": "唇腭裂录像及唇腭裂实习教学查房",
+   "teacher": "钦传奇",
    "room": "101",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "钦传奇"
+   ]
   },
   {
    "date": "2026-12-03",
@@ -2094,11 +2390,16 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙3",
-   "topic": "",
-   "teacher": "",
+   "topic": "松牙固定术（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "陈磊"
+   ]
   },
   {
    "date": "2026-12-07",
@@ -2107,11 +2408,17 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙4",
-   "topic": "",
-   "teacher": "",
+   "topic": "间隙管理和间隙保持（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "陈磊",
+    "梁戈"
+   ]
   },
   {
    "date": "2026-12-08",
@@ -2120,11 +2427,17 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "儿牙4",
-   "topic": "",
-   "teacher": "",
+   "topic": "间隙管理和间隙保持（头模）",
+   "teacher": "杨倩等",
    "room": "202",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "杨倩",
+    "喻健",
+    "陈磊",
+    "梁戈"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -2159,11 +2472,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科4",
-   "topic": "",
-   "teacher": "",
+   "topic": "牙颌面畸形、牵张成骨技术的应用及教学查房",
+   "teacher": "撒国良",
    "room": "101",
    "kind": "lab",
-   "group": "乙"
+   "group": "乙",
+   "teachers": [
+    "撒国良"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -2172,11 +2488,14 @@ window.SCHEDULE = {
    "startPeriod": 6,
    "endPeriod": 8,
    "course": "外科4",
-   "topic": "",
-   "teacher": "",
+   "topic": "牙颌面畸形、牵张成骨技术的应用及教学查房",
+   "teacher": "撒国良",
    "room": "101",
    "kind": "lab",
-   "group": "甲"
+   "group": "甲",
+   "teachers": [
+    "撒国良"
+   ]
   },
   {
    "date": "2026-12-15",
