@@ -28,11 +28,7 @@ body{
   background-size:cover; background-position:center; background-attachment:fixed;
   transition:background-color .25s; overscroll-behavior-y:none;
 }
-body.has-wall{background-image:var(--wall)}
-body.has-wall .card, body.has-wall .grid, body.has-wall .row{ background:rgba(255,255,255,.92); }
-body.has-wall[data-theme="dark"] .card,
-body.has-wall[data-theme="dark"] .grid,
-body.has-wall[data-theme="dark"] .row{ background:rgba(30,39,35,.92); }
+
 
 #app{max-width:560px;margin:0 auto;padding-bottom:76px;min-height:100vh}
 
@@ -181,26 +177,23 @@ input[type=file]{font-size:12px;width:100%}
     <div class="panel">
       <div class="card">
         <h3>我的分组</h3>
-        <div class="grp"><label>甲 / 乙（牙体、修复、外科等实验）</label><div class="seg" id="segAb"></div></div>
-        <div class="grp"><label>1 / 2 / 3（数字化实验）</label><div class="seg" id="segN"></div></div>
-        <div class="grp"><label>PBL（周一 / 周二）</label><div class="seg" id="segPbl"></div></div>
+        <div class="grp"><label>甲 / 乙</label><div class="seg" id="segAb"></div></div>
+        <div class="grp"><label>1 / 2 / 3</label><div class="seg" id="segN"></div></div>
+        <div class="grp"><label>PBL</label><div class="seg" id="segPbl"></div></div>
         <div class="hint" id="grpHint"></div>
       </div>
 
       <div class="card">
-        <h3>外观</h3>
+        <h3>配色</h3>
         <div class="themes" id="themes"></div>
-        <div class="hint" style="margin-top:12px">课块透明度</div>
-        <input type="range" id="opa" min="55" max="100" step="5">
-        <div class="hint" style="margin-top:12px">自定义壁纸</div>
-        <input type="file" id="wall" accept="image/*">
-        <div class="btnrow" style="margin-top:8px"><button class="btn ghost" onclick="clearWall()">清除壁纸</button></div>
       </div>
 
       <div class="card">
-        <h3>上课提醒</h3>
+        <h3>上课提醒与导出</h3>
+        <div class="hint" style="margin-top:0">提前多久提醒</div>
         <div class="seg" id="segRemind"></div>
-        <div class="hint">选择提前多少分钟。提醒会写进导出的日历文件，由手机系统负责通知，<b>锁屏也会响</b>。</div>
+        <button class="btn" style="margin-top:12px" onclick="exportICS()">导出到手机日历</button>
+        <div class="hint">先选提醒时间，再导出。导入后由手机日历负责提醒，锁屏也会响。</div>
       </div>
 
       <div class="card">
@@ -214,22 +207,12 @@ input[type=file]{font-size:12px;width:100%}
           <button class="btn ghost" onclick="resetData()">恢复内置数据</button>
         </div>
         <input type="file" id="fileData" accept=".json,application/json" style="display:none">
-        <div class="hint">老师出了新版课表，维护者替换站点数据后，你点「检查更新」就能拿到，不用重新安装。</div>
-      </div>
-
-      <div class="card">
-        <h3>导出</h3>
-        <button class="btn" onclick="exportICS()">导出到手机日历</button>
-        <div class="hint">导出后打开 .ics，选择「添加到日历」。桌面日历小组件就会显示课程，并按你设置的分钟数提醒。</div>
+        <div class="hint">课表有更新时，点「检查更新」即可获取最新版。</div>
       </div>
 
       <div class="card">
         <h3>关于</h3>
-        <div class="hint">
-          数据来源：口腔医学院教学办公室《2026-2027 学年第一学期教学安排》。<br>
-          数据和设置都保存在你自己的设备上，不会上传。<br>
-          作品：拼课表 · 武汉大学数智马拉松大赛
-        </div>
+        <div class="hint">数据来自口腔医学院教学办公室发布的课程安排。<br>你的分组和设置只保存在本机，不会上传。</div>
       </div>
     </div>
   </div>
@@ -302,9 +285,9 @@ let curWeek = null;
 let view = 'today';
 
 function loadState(){
-  try{ return Object.assign({ab:'甲', n:1, pbl:'mon', theme:'green', opacity:100, remind:15, wall:''},
+  try{ return Object.assign({ab:'甲', n:1, pbl:'mon', theme:'green', remind:15},
                             JSON.parse(localStorage.getItem(KEY)||'{}')); }
-  catch(e){ return {ab:'甲', n:1, pbl:'mon', theme:'green', opacity:100, remind:15, wall:''}; }
+  catch(e){ return {ab:'甲', n:1, pbl:'mon', theme:'green', remind:15}; }
 }
 function saveState(){ localStorage.setItem(KEY, JSON.stringify(S)); }
 
@@ -342,14 +325,6 @@ function periodStart(e){
 
 function applyTheme(){
   document.body.dataset.theme = S.theme;
-  document.documentElement.style.setProperty('--block-opacity', S.opacity/100);
-  if(S.wall){
-    document.body.classList.add('has-wall');
-    document.body.style.setProperty('--wall', `url(${S.wall})`);
-  } else {
-    document.body.classList.remove('has-wall');
-    document.body.style.removeProperty('--wall');
-  }
   const meta = document.querySelector('meta[name=theme-color]');
   const t = THEMES.find(x=>x.id===S.theme);
   if(meta && t) meta.setAttribute('content', t.c);
@@ -454,15 +429,14 @@ function renderSettings(){
   segHTML(document.getElementById('segPbl'), [{v:'mon',t:'周一'},{v:'tue',t:'周二'}], S.pbl, 'setPbl');
   segHTML(document.getElementById('segRemind'), [5,10,15,20,30].map(m=>({v:m,t:m+' 分钟'})), S.remind, 'setRemind');
   document.getElementById('grpHint').textContent =
-    S.ab==='甲' ? '甲组通常配 1 组或 2 组。' : '乙组通常配 2 组或 3 组。';
+    (S.ab==='甲' ? '甲组通常配 1 组或 2 组。' : '乙组通常配 2 组或 3 组。') + '以群里的分组名单为准。';
   document.getElementById('themes').innerHTML = THEMES.map(t=>
     `<div class="sw ${S.theme===t.id?'on':''}" style="background:${t.c}" onclick="setTheme('${t.id}')">
       <span style="color:${t.id==='dark'?'#fff':'#333'}">${t.name}</span></div>`).join('');
-  document.getElementById('opa').value = S.opacity;
   const dates = D.entries.map(e=>e.date).sort();
-  const srcName = {builtin:'内置', import:'你导入的', cached:'已更新'}[DATA_SRC] || '内置';
+  const srcName = {builtin:'内置', import:'导入', cached:'已更新'}[DATA_SRC] || '内置';
   document.getElementById('dataInfo').textContent =
-    `${D.entries.length} 条 · ${dates[0]} 至 ${dates[dates.length-1]} · 版本 ${D.version||'-'} · ${srcName}`;
+    `${dates[0]} 至 ${dates[dates.length-1]} · 共 ${D.entries.length} 条 · 版本 ${D.version||'-'} · ${srcName}`;
 }
 
 function renderGroupModal(){
@@ -470,7 +444,7 @@ function renderGroupModal(){
   segHTML(document.getElementById('mN'), allowedN().map(n=>({v:n,t:n+' 组'})), S.n, 'setN');
   segHTML(document.getElementById('mPbl'), [{v:'mon',t:'周一'},{v:'tue',t:'周二'}], S.pbl, 'setPbl');
   document.getElementById('mHint').textContent =
-    (S.ab==='甲'?'甲组通常配 1 组或 2 组。':'乙组通常配 2 组或 3 组。') + ' 不确定的话，看群里的实验课分组名单。';
+    (S.ab==='甲'?'甲组通常配 1 组或 2 组。':'乙组通常配 2 组或 3 组。') + '以群里的分组名单为准。';
 }
 
 /* ---------- 交互 ---------- */
@@ -513,18 +487,6 @@ function showDetail(e){
   document.getElementById('detail').classList.add('show');
 }
 function closeDetail(){ document.getElementById('detail').classList.remove('show'); }
-
-/* ---------- 壁纸 ---------- */
-document.getElementById('wall').addEventListener('change', ev=>{
-  const f = ev.target.files[0]; if(!f) return;
-  const r = new FileReader();
-  r.onload = ()=>{ S.wall = r.result; saveState(); applyTheme(); };
-  r.readAsDataURL(f);
-});
-function clearWall(){ S.wall=''; saveState(); applyTheme(); }
-document.getElementById('opa').addEventListener('input', ev=>{
-  S.opacity = Number(ev.target.value); saveState(); applyTheme();
-});
 
 /* ---------- 数据导入 ---------- */
 document.getElementById('fileData').addEventListener('change', ev=>{
